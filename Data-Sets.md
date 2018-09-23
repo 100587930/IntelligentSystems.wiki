@@ -4,3 +4,6 @@
 
 Solar generation
 * https://pvoutput.org/outputs.jsp
+
+General House Power Usage
+* https://data.gov.au/dataset/electricity-consumption-benchmarks
