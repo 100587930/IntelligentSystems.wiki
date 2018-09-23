@@ -7,3 +7,6 @@ Solar generation
 
 General House Power Usage
 * https://data.gov.au/dataset/electricity-consumption-benchmarks
+
+Common Apliance Power Usage
+* https://data.gov.au/dataset/energy-rating-for-household-appliances
