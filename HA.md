@@ -6,3 +6,5 @@
 * wait during the day
 * at the end of the day it evaluates and "pays" for the power working out if it was estimating correctly or was under
 * Sends feedback into the appliance agent to modify the estimate for later use
+
+![](blob:https://imgur.com/8b8eda12-3cee-4a13-9a07-b02810b38378)
