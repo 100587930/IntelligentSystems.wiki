@@ -7,4 +7,3 @@ GUI elements to create
 
 Extra
 * Option for manual data entry
-* 
